@@ -1,0 +1,33 @@
+footer{background:#060605;color:#eee;padding:clamp(8px,2.6vw,44px);font-family:'Inter Tight',sans-serif}
+.fframe{border:0;border-radius:clamp(20px,2vw,28px);background:#12130f;padding:clamp(20px,3.4vw,48px);box-shadow:0 0 0 clamp(5px,1vw,13px) #0a0b09,0 0 0 calc(clamp(5px,1vw,13px) + 1px) #2b2c28;container-type:inline-size}
+.big{margin:0;padding:6px 0 30px;border-bottom:1px solid #2a2b26;font:800 9.3cqw/.95 'Barlow C',sans-serif!important;letter-spacing:0;text-transform:uppercase;text-align:center;white-space:nowrap;color:#fff}.big b{display:inline-block;font-weight:800}
+.fcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;padding:40px 0}.fcols h3{margin:0 0 16px;font:500 .9rem 'Inter Tight',sans-serif!important;letter-spacing:.02em!important;text-transform:uppercase;color:#8e9290}
+.fcols ul{list-style:none;margin:0;padding:0}.fcols li{display:flex;gap:9px;align-items:center;margin:0 0 8px;font-size:.92rem}.fcols li>span{min-width:0;overflow-wrap:anywhere}.fcols li[hidden]{display:none}.fcols li.gap{margin-bottom:20px}.fcols li.gapt{margin-top:18px}.fcols a{text-decoration:none}.fcols p{margin:0 0 14px;font-size:.92rem}
+.fcols .rates{justify-content:space-between}.rates a{color:#8e9290;font-size:.82rem;white-space:nowrap}
+.ic,.social svg{width:17px;height:17px;flex:none;fill:none;stroke:#a3a7a4;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#map{margin:0}#map .btn{background:#22231e;color:#f4f4f1;border:1px solid #33342e;border-radius:99px;padding:8px 16px;font-size:.82rem}
+.copy{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;border-top:1px solid #2a2b26;margin:0;padding-top:24px;text-align:left;color:#8e9290;font-size:.76rem;text-transform:uppercase}
+.copy p{margin:0}.copy .by{border-left:1px solid #2a2b26;padding-left:22px}.copy .by b{color:#ccc;margin-left:6px}
+.legal{display:flex;flex-wrap:wrap;gap:4px 16px;margin-left:auto!important}.legal button,.legal a{border:0;background:none;padding:4px 0;color:#8e9290;font:inherit;text-transform:uppercase;text-decoration:none;cursor:pointer}.legal button:hover,.legal a:hover{color:#fff}
+.social{gap:10px}.social a,.social span{display:grid;place-content:center;width:36px;height:36px;padding:0;border:0;border-radius:50%}.social span{opacity:.35}.social a:hover{background:#2a2b26}
+#dbody a{text-underline-offset:3px}
+.readmore{display:none}
+.dock{display:none}
+@media(max-width:1000px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}.legal{margin-left:0!important}}
+@media(max-width:700px){
+.big{font-size:25cqw!important;line-height:.9!important;text-align:left;white-space:normal}.big b{display:block}.big b:last-child{font-size:.78em;white-space:nowrap}
+.fcols{grid-template-columns:minmax(0,1fr);gap:28px;padding:28px 0}.fcols li{font-size:1rem;margin-bottom:12px}
+.copy{flex-direction:column;align-items:flex-start;padding-top:20px}.copy .by{border:0;padding:0}.legal{gap:8px 18px}.social a,.social span{width:46px;height:46px}
+/* phone layout */
+body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+.dock{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px 10px calc(10px + env(safe-area-inset-bottom));background:rgba(18,19,15,.96);border-top:1px solid #2b2c28}
+.dock a{display:grid;place-content:center;min-height:48px;border:1px solid #33342e;border-radius:12px;text-decoration:none;font:500 .95rem 'Inter Tight',sans-serif;color:#f4f4f1}.dock a.pri{background:#fdfdfc;color:#0c0d0a;border-color:#fdfdfc}
+.top{padding:8px 10px}.top nav{width:100%}.top nav a{flex:1;text-align:center;padding:9px 0}.brand small{display:none}
+.htop nav{width:100%}.htop nav a{flex:1;text-align:center;padding:11px 0!important}
+input,select,textarea,#strip input,#strip select{font-size:16px!important}
+.drawer{height:calc((100vw - 36px)*1.38)!important}.dhead button{width:44px!important;height:44px!important;font-size:16px!important;margin-left:6px}
+section{padding:48px 16px}.vrow video{max-width:100%!important;max-height:68svh}
+.readmore{display:inline-block;border:1px solid #33342e;border-radius:99px;background:none;color:#f4f4f1;padding:11px 22px;font:500 .95rem 'Inter Tight',sans-serif;cursor:pointer}
+.more{display:none}.open .more{display:block}
+.arw{width:44px!important;height:44px!important;top:calc(50% - 22px)!important}
+.pills{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.pills button{flex:none;min-height:44px}}

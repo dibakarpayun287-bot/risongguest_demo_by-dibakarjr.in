@@ -1,0 +1,9 @@
+HOW TO PUT THE WEBSITE ONLINE
+1. Buy any hosting that supports PHP 8 (with a domain and free SSL).
+2. In the hosting File Manager, open public_html, upload this zip and Extract.
+3. Turn on SSL (https) for the domain.
+4. Open yourdomain.com/admin.html . Enter the setup code from config.php, then create your own username, password and a personal question with its answer. Do this immediately. Login asks for all of them; the portal logs out after 30 idle minutes.
+5. Folders "store" and "uploads" must be writable (they normally are).
+6. Backup: download "store" and "uploads" from time to time.
+Keep config.php private. If hosting is not Apache/LiteSpeed, ask the host to block public access to the store folder.
+Online payment is not included: guests send a request, the manager calls and confirms.

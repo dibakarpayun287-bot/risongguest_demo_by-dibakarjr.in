@@ -1,0 +1,24 @@
+@font-face{font-family:'Inter Tight';src:url(fonts/inter-tight-latin-400-normal.woff2) format('woff2');font-weight:300 400;font-display:swap}
+@font-face{font-family:'Inter Tight';src:url(fonts/inter-tight-latin-500-normal.woff2) format('woff2');font-weight:500 800;font-display:swap}
+:root{--bg:#0b0c0a;--card:#141511;--ink:#f4f4f1;--muted:#8e9290;--deep:#141511;--gold:#a3a7a4;--clay:#f4f4f1;color-scheme:dark}
+body,button,input,select,textarea,.btn,.pills button,.tog button{font-family:'Inter Tight',sans-serif}
+h1,h2,h3,.brand,.price,.vrow h3,.fcols h3,.logo,.none,#marq,.gh,.stage h1{font-family:'Inter Tight',sans-serif!important;font-weight:500!important;letter-spacing:-.035em}
+section>h2,.vrow h3,.body h3,.stage h1{text-transform:uppercase}section>h2{font-size:clamp(2.4rem,7vw,5.4rem);line-height:.92}
+.top,.top.solid{background:#12130f;border-bottom:1px solid #26271f}.brand{font-size:clamp(.95rem,2vw,1.25rem)}.brand small{font-family:'Inter Tight',sans-serif;color:#8e9290}
+nav a{border-color:#30322c;font-weight:500}nav a:hover,nav a.on{background:#fff;border-color:#fff;color:#0c0d0a}
+.marquee{background:#12130f;color:#a3a7a4;border-block:1px solid #26271f}
+.btn{background:#fdfdfc;color:#0c0d0a;border-radius:10px;font-weight:500}.btn:hover{background:#d9dbd6}
+.dates,.card{background:#141511;border:1px solid #23241d;box-shadow:none}.card:hover{box-shadow:0 24px 60px #000}
+input,select,textarea{background:#1b1d17;border-color:#2c2e28;color:#f4f4f1}
+.pills button{border-color:#30322c;color:#f4f4f1}.pills button.on{background:#fff;border-color:#fff;color:#0c0d0a}
+.tag{background:#fff;color:#0c0d0a}.price small,.body p{color:#8e9290}.none{color:#a3a7a4}
+.vrow video{box-shadow:0 30px 70px #000;border:1px solid #26271f}.vrow h4{font-family:'Inter Tight',sans-serif;font-weight:500;color:#d5d7d2}.vrow p.short{color:#f4f4f1}
+#menu{background:#0b0c0a}.tog button.on,.go,.mini button:hover{background:#fdfdfc;color:#0c0d0a}.bowl img{border-color:#1b1d17;box-shadow:0 0 0 2px #30322c,0 40px 70px #000}
+.round{border-color:#26271f}.dish,.rail{background:#141511}.dish:hover{background:#1b1d17}.dish b{color:#fff}
+dialog{background:#141511;color:#f4f4f1;border:1px solid #2c2e28}.x{color:#fff}.err{color:#ff9a8a}
+.sticker{position:absolute;z-index:2;right:12px;top:12px;width:68px;height:68px;border-radius:50%;display:grid;place-content:center;text-align:center;line-height:1;background:#fff;color:#0c0d0a;rotate:-12deg;box-shadow:0 8px 22px rgba(0,0,0,.5);outline:1px dashed #0c0d0a;outline-offset:-6px}.sticker b{font-size:1.25rem}.sticker small{font-size:.65rem;letter-spacing:.15em}
+.progress{background:#fff}footer{background:#060605}.fframe{background:#12130f;border-color:#2b2c28}.social a:hover{background:#fff;color:#0c0d0a}
+#map .btn{color:#f4f4f1}
+#places{position:relative}section{overflow-x:clip}
+
+.dish.thali ul{list-style:none;padding:0;margin:0 0 10px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.dish.thali li{font-size:.8rem;line-height:1.3;color:#e4e5e0;border:1px solid #33342e;border-radius:99px;padding:5px 11px}.dish.thali p{text-transform:uppercase;letter-spacing:.12em;font-size:.68rem}@media(max-width:700px){.dish.thali{grid-column:1/-1}}
